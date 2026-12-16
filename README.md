@@ -1,5 +1,9 @@
 # RevenueLens – Enterprise Order-to-Cash & Working Capital Intelligence
 
+## Power BI Dashboard Preview
+
+![RevenueLens Power BI Dashboard](docs/images/RevenueLens.png)
+
 An end-to-end Data Analytics portfolio project focused on Accounts Receivable (AR), payment reconciliation, invoice ageing, unapplied cash, dispute management, and collection effectiveness.
 
 **Project Type:** End-to-End Data Analytics  
